@@ -47,10 +47,7 @@ faq = {
 with st.sidebar:
     st.header("⚙️ Configuration")
 
-    api_key = st.text_input(
-        "Gemini API Key",
-        type="password"
-    )
+    api_key = st.secrets["GEMINI_API_KEY"]
 
     model_name = st.selectbox(
         "Choose model",
